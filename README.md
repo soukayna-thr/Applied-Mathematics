@@ -80,7 +80,7 @@ Contenu :
 <td width="65%" valign="top">
 
 Contenu : 
-- Chapitre I : Espaves métriques
+- Chapitre I : Espaces métriques
 - Chapitre II : Espaces topologiques
 - Chapitre III : Applications continues et homèomorphisme
 - Chapitre IV : Espaces topologiques compacts, connexes
